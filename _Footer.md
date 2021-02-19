@@ -1,0 +1,1 @@
+The polyhedral dice add-ons were created by Andrea Springer in 2020. You're free to use the add-ons, share the add-ons, and sell physical dice  you create using the add-ons. You do **not** have my permission to sell these add-ons, sell files you make with the use of these add-ons, or claim that the code is your own work.
